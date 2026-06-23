@@ -1,0 +1,6 @@
+{
+  "name": "Canal Psicossocial",
+  "description": "Canal Psicossocial Corporativo orientado à triagem, acolhimento e conformidade regulatória de integridade ocupacional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
